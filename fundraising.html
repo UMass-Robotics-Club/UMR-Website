@@ -3,64 +3,184 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fundraising | UMass Robotics Club</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Support Us | UMass Robotics Club</title>
+  <meta name="description" content="Sponsor or donate to the UMass Robotics Club and invest in the next generation of roboticists.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="banner">
-    <img src="assets/logo.png" alt="Robotics Club Logo" class="logo">
-
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="fundraising.html" class="active">Fundraising</a>
-      <a href="executive-board.html">Executive Board</a>
-      <a href="contact-us.html">Contact Us</a>
-    </nav>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">Teams</a>
+        <a href="executive-board.html">Leadership</a>
+        <a href="fundraising.html" aria-current="page">Support Us</a>
+        <a href="contact-us.html">Contact</a>
+        <a class="nav-cta" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join us</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="section reveal">
-      <h1>Fundraising</h1>
-      <h2>A Message from Our Presidents</h2>
-      <div class="card"><p style="font-size: 15px;"> 
-          <b>Dear future supporters,</b>
-          <br>
-          <br> Our mission is to create a welcoming space for all students—no matter their major or experience level—to explore the world of robotics.
-          <br>
-          <br> Our club brings together students from engineering, computer science, and beyond to explore robotics through hands-on projects. We're a community of makers and innovators who believe that the best learning happens when you turn ideas into real, functional machines.
-          <br>
-          <br> Your sponsorship invests in the next generation of roboticists and engineers. It creates opportunities for students to experiment, fail, learn, and ultimately succeed in ways that will shape their careers and our industry.
-          <br>
-          <br> We hope you'll join us in building a future where innovation, education, and collaboration drive everything we do. 
-          <br>
-          <br> Thank you,
-          <br> Kira Seggerty
-          <br> &nbsp;&nbsp; UMR President
-          <br> Liam Curry
-          <br> &nbsp;&nbsp; UMR Vice-President
-          
-      </p></div>
-      <br>
-      <h2>How to Donate</h2>
-        <h4>Pay by Credit Card:</h4>
-        <p> Visit: <a href="https://www.umass.edu/giving/ways-give" target="_blank">https://www.umass.edu/giving/ways-give</a>
-        <br>Click "Give" in the top right corner
-        <br>Select "Other" in "Fund Designation"
-        <br>Type "UMass Robotics Club" </p>
+  <main id="main">
 
-        <h4>Pay by Check:</h4>
-        <p>Payable to: University of Massachusetts Amherst
-        Mail to:
-        <br>UMass Amherst College of Engineering, C/O Development
-        <br>140 Marston Hall, 130 Natural Resources Road
-        <br>Amherst, MA 01003-9293
-        <br>Include "UMass Robotics Club" in memo line</p>
+    <!-- Hero -->
+    <section class="section--dark">
+      <div class="container hero split">
+        <div class="stack" style="gap: 24px; flex-basis: 540px">
+          <p class="eyebrow">Support us · Fundraising</p>
+          <h1 class="display" style="font-size: clamp(40px, 5vw, 72px)">Invest in the next generation of <span class="accent">roboticists.</span></h1>
+          <p class="lead">Sponsors fund the materials, events, and education programs that make robotics accessible to every UMass student, whatever their major.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#donate">How to donate</a>
+            <a class="btn btn--ghost-light" href="mailto:umassroboticsclub@gmail.com?subject=Sponsorship%20inquiry">Become a sponsor</a>
+          </div>
+        </div>
+        <img class="photo-cover h-520 cut-2" style="flex-basis: 420px" src="assets/img/workshop.jpg" alt="Members building around a 3D printer in the workshop">
+      </div>
+      <div class="hazard" aria-hidden="true"></div>
     </section>
+
+    <!-- Ways to partner -->
+    <section class="section reveal">
+      <div class="container stack stack--lg">
+        <div class="stack stack--sm">
+          <p class="eyebrow">Ways to partner</p>
+          <h2 class="title">Two ways to get involved</h2>
+        </div>
+        <div class="grid grid--wide" style="gap: 24px">
+          <div class="partner-card cut-tr">
+            <p class="kicker">For industry &amp; research organizations</p>
+            <h3>Corporate partnerships</h3>
+            <p>Collaborate with motivated, skilled students on industry-applicable robotics projects, creating opportunities for talent development, applied research, and brand visibility in a leading academic environment.</p>
+          </div>
+          <div class="partner-card cut-tr">
+            <p class="kicker">For companies, alumni &amp; community</p>
+            <h3>Sponsorship</h3>
+            <p>Directly empower the next generation of roboticists by funding materials, events, and education programs, making robotics education more accessible and impactful at UMass and beyond.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Letter -->
+    <section class="section section--light reveal">
+      <div class="container split split--top">
+        <div class="stack" style="gap: 16px; flex-basis: 300px">
+          <p class="eyebrow">A message from our presidents</p>
+          <h2 class="title" style="font-size: clamp(30px, 3.2vw, 42px)">Dear future supporters,</h2>
+          <img class="letter-mark" src="assets/brand/logo-dropout-vertical.png" alt="">
+        </div>
+        <div class="letter" style="flex: 2 1 560px">
+          <p>Our mission is to create a welcoming space for all students, no matter their major or experience level, to explore the world of robotics.</p>
+          <p>Our club brings together students from engineering, computer science, and beyond to explore robotics through hands-on projects. We’re a community of makers and innovators who believe the best learning happens when you turn ideas into real, functional machines.</p>
+          <p>Your sponsorship invests in the next generation of roboticists and engineers. It creates opportunities for students to experiment, fail, learn, and ultimately succeed in ways that will shape their careers and our industry.</p>
+          <p>We hope you’ll join us in building a future where innovation, education, and collaboration drive everything we do.</p>
+          <p class="signoff">Thank you,</p>
+          <div class="signers">
+            <p><strong>Kira Seggerty</strong><span>President, UMass Robotics Club</span></p>
+            <p><strong>Liam Curry</strong><span>Vice-President, UMass Robotics Club</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to donate -->
+    <section id="donate" class="section reveal">
+      <div class="container stack stack--lg">
+        <div class="stack stack--sm" style="max-width: 720px">
+          <p class="eyebrow">How to donate</p>
+          <h2 class="title">Give through UMass Amherst</h2>
+          <p class="prose">All gifts go through the university. Be sure to designate <strong>“UMass Robotics Club”</strong> so your gift reaches us.</p>
+        </div>
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr))">
+          <div class="donate-card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/></svg>
+              <h3>Pay by credit card</h3>
+            </div>
+            <ol class="steps">
+              <li><span>Visit <a href="https://www.umass.edu/giving/ways-give" target="_blank" rel="noopener"><strong>umass.edu/giving/ways-give</strong></a></span></li>
+              <li><span>Click <strong>“Give”</strong> in the top right corner</span></li>
+              <li><span>Select <strong>“Other”</strong> under Fund Designation</span></li>
+              <li><span>Type <strong>“UMass Robotics Club”</strong></span></li>
+            </ol>
+            <a class="btn btn--dark" style="align-self: flex-start" href="https://www.umass.edu/giving/ways-give" target="_blank" rel="noopener">Give online
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+          <div class="donate-card">
+            <div class="card-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <h3>Pay by check</h3>
+            </div>
+            <div class="stack" style="gap: 6px">
+              <p class="kicker">Payable to</p>
+              <p style="font-size: 17px">University of Massachusetts Amherst</p>
+            </div>
+            <div class="stack" style="gap: 6px">
+              <p class="kicker">Mail to</p>
+              <address>UMass Amherst College of Engineering, C/O Development<br>140 Marston Hall, 130 Natural Resources Road<br>Amherst, MA 01003-9293</address>
+            </div>
+            <p class="note">Include <strong>“UMass Robotics Club”</strong> in the memo line.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section--orange section--tight cta">
+      <div class="container">
+        <div class="copy">
+          <h2>Let’s build something together.</h2>
+          <p>For sponsorship packages and partnership questions, email our board.</p>
+        </div>
+        <a class="btn btn--dark" style="overflow-wrap: anywhere" href="mailto:umassroboticsclub@gmail.com?subject=Sponsorship%20inquiry">umassroboticsclub@gmail.com</a>
+      </div>
+    </section>
+
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/logo-dropout.png" alt="UMass Robotics Club">
+          <p>Building the future, one robot at a time. A registered student organization at UMass Amherst.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Footer">
+            <h2>Explore</h2>
+            <a href="about.html">Teams</a>
+            <a href="executive-board.html">Leadership</a>
+            <a href="fundraising.html">Support Us</a>
+            <a href="contact-us.html">Contact</a>
+          </nav>
+          <div class="footer-col">
+            <h2>Connect</h2>
+            <a href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Discord</a>
+            <a href="https://instagram.com/umassrobotics" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://linkedin.com/company/umass-robotics-club" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://campuspulse.org/organization/umass-robotics-club" target="_blank" rel="noopener">Campus Pulse</a>
+          </div>
+          <div class="footer-col">
+            <h2>Email</h2>
+            <a href="mailto:umassroboticsclub@gmail.com">umassroboticsclub@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 UMass Robotics Club · University of Massachusetts Amherst</p>
+        <p>Amherst, MA</p>
+      </div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>

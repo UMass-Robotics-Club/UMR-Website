@@ -1,87 +1,235 @@
-<html>
-  
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UMass Robotics Club</title>
-  <link rel="stylesheet" href="style.css">
+  <title>UMass Robotics Club | Building the future, one robot at a time</title>
+  <meta name="description" content="The UMass Robotics Club is a welcoming space for all UMass Amherst students, no matter their major or experience level, to explore the world of robotics.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-
 <body>
-<header class="banner">
-  <img src="assets/logo.png" alt="Robotics Club Logo" class="logo">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <nav>
-    <a href="index.html" class="active">Home</a>
-    <a href="about.html">About</a>
-    <a href="fundraising.html">Fundraising</a>
-    <a href="executive-board.html">Executive Board</a>
-    <a href="contact-us.html">Contact Us</a>
-  </nav>
-</header>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">Teams</a>
+        <a href="executive-board.html">Leadership</a>
+        <a href="fundraising.html">Support Us</a>
+        <a href="contact-us.html">Contact</a>
+        <a class="nav-cta" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join us</a>
+      </nav>
+    </div>
+  </header>
 
-<main>
+  <main id="main">
 
-  <!-- ===== Hero Section ===== -->
-  <section class="hero reveal">
-    <h1 class="logo-text"><img src="assets/logo-text.png" alt="UMass Robotics Club"></h1>
-    <p>Hands-on robotics. Real-world impact. All experience levels welcome.</p>
-  </section>
-
-  <!-- ===== About Section ===== -->
-  <section class="section reveal">
-    <h2>Who We Are</h2>
-    <p>
-      The UMass Robotics Club is a welcoming space for all students—no matter their
-      major or experience level—to explore the world of robotics.
-    </p>
-    <p>
-      Our projects are hands-on and cross-disciplinary, spanning mechanical design,
-      software development, electronics, and creative problem-solving.
-    </p>
-  </section>
-
-  <!-- ===== Image Break ===== -->
-  <section class="image-section reveal">
-    <img src="assets/logo.png" alt="Robotics Club Logo" class="logo">
-  </section>
-
-  <!-- ===== Skills Section ===== -->
-  <section class="section reveal">
-    <h2>What You’ll Learn</h2>
-    <ul>
-      <li>Mechanical design & CAD</li>
-      <li>Embedded systems & electronics</li>
-      <li>Software, controls, and autonomy</li>
-      <li>Teamwork, leadership, and engineering thinking</li>
-    </ul>
-  </section>
-
-  <!-- ===== Teams Section ===== -->
-  <section class="section alt reveal">
-    <h2>This Year’s Teams</h2>
-
-    <div class="cards">
-      <div class="card">
-        <h3>Research Team</h3>
-        <p>
-          Partnering with the Dynamic & Autonomous Robotics Systems Lab to design
-          a lightweight quadruped robot for real research applications.
-        </p>
+    <!-- Hero -->
+    <section class="section--dark">
+      <div class="container hero split">
+        <div class="stack" style="gap: 28px">
+          <p class="eyebrow">UMass Amherst · Student Robotics</p>
+          <h1 class="display">Building the future, <span class="accent">one robot at a time.</span></h1>
+          <p class="lead">A welcoming space for every student, no matter their major or experience level, to explore the world of robotics.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join our Discord
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+            <a class="btn btn--ghost-light" href="fundraising.html">Support the club</a>
+          </div>
+        </div>
+        <div class="hero-media" style="flex-basis: 440px">
+          <img class="photo cut-2" src="assets/img/hero-stairs.jpg" alt="UMass Robotics Club members together at Media Day, Fall 2026">
+          <img class="arm" src="assets/brand/arm-orange.png" alt="">
+        </div>
       </div>
+      <div class="hazard" aria-hidden="true"></div>
+    </section>
 
-      <div class="card">
-        <h3>Ant Weight BattleBots</h3>
-        <p>
-          Beginner-friendly competition where teams design, build, and battle
-          small-scale robots in a supported learning environment.
-        </p>
+    <!-- Facts -->
+    <section class="section--light facts">
+      <div class="container grid">
+        <p class="fact"><strong>All majors welcome</strong><span>No experience required. We teach you.</span></p>
+        <p class="fact"><strong>Two project teams</strong><span>Research quadruped &amp; Antweight BattleBots.</span></p>
+        <p class="fact"><strong>Real research partner</strong><span>Dynamic &amp; Autonomous Robotics Systems Lab.</span></p>
+      </div>
+    </section>
+
+    <!-- Who we are -->
+    <section class="section reveal">
+      <div class="container split">
+        <div class="stack">
+          <p class="eyebrow">Who we are</p>
+          <h2 class="title">A community of engineers, coders and makers.</h2>
+          <p class="prose">The UMass Robotics Club is a collaborative community of students driven by curiosity and creativity. We unite engineers, computer scientists, and makers of all disciplines to design, build, and test real-world robotics systems.</p>
+          <p class="prose">Members gain hands-on experience through research partnerships, competitive projects, and mentorship, building both technical and teamwork skills along the way.</p>
+        </div>
+        <figure>
+          <img class="photo-cover h-420 cut-tr" style="--cut: 40px" src="assets/img/general-body.jpg" alt="Club members gathered for a group photo at a general body meeting">
+          <figcaption>General body meeting</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Core values -->
+    <section class="section section--light reveal">
+      <div class="container stack stack--lg">
+        <div class="stack stack--sm">
+          <p class="eyebrow">What drives us</p>
+          <h2 class="title">Our core values</h2>
+        </div>
+        <div class="grid">
+          <div class="value-card cut-tr">
+            <p class="num" aria-hidden="true">01</p>
+            <h3>Innovation</h3>
+            <p>We experiment, iterate, and innovate to build outside the conventional.</p>
+          </div>
+          <div class="value-card cut-tr">
+            <p class="num" aria-hidden="true">02</p>
+            <h3>Education</h3>
+            <p>We learn by turning ideas into real, functional machines.</p>
+          </div>
+          <div class="value-card cut-tr">
+            <p class="num" aria-hidden="true">03</p>
+            <h3>Collaboration</h3>
+            <p>To do what we do best, we work together, combining diverse skills and perspectives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teams -->
+    <section class="section reveal">
+      <div class="container stack stack--lg">
+        <div class="head-row">
+          <div class="stack stack--sm">
+            <p class="eyebrow">What we do</p>
+            <h2 class="title">This year’s teams</h2>
+          </div>
+          <a class="text-link" href="about.html">Explore the teams
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        </div>
+        <div class="grid grid--wide">
+          <article class="team-card">
+            <img src="assets/img/quadruped-leg.jpg" alt="Member holding a quadruped robot leg assembly in the lab">
+            <div class="body">
+              <p class="tag">Research</p>
+              <h3>Research Team</h3>
+              <p>Partnering with the Dynamic &amp; Autonomous Robotics Systems Lab to design a lightweight quadruped robot for real research applications: controls, hardware integration, and autonomy.</p>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="assets/img/build-1.jpg" alt="Member assembling a robot at a workbench" style="object-position: 50% 45%">
+            <div class="body">
+              <p class="tag tag--orange">Beginner-friendly</p>
+              <h3>Antweight BattleBots</h3>
+              <p>Teams design and build one-pound combat robots for campus and regional competitions, learning core engineering in a fun, approachable way, with advisors from the research team.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--dark rel">
+      <img class="watermark" src="assets/brand/arm-orange.png" alt="">
+      <div class="container split split--top">
+        <div class="stack" style="flex: 1 1 340px">
+          <p class="eyebrow">Skills</p>
+          <h2 class="title">What you’ll <span class="accent">learn</span></h2>
+          <p class="prose" style="max-width: 420px">Our projects are cross-disciplinary. Every robot needs a mechanism, a brain, code, and a team.</p>
+        </div>
+        <div class="grid grid--ruled" style="flex: 2 1 560px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr))">
+          <div class="tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ff7431" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+            <h3>Mechanical design &amp; CAD</h3>
+          </div>
+          <div class="tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ff7431" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg>
+            <h3>Embedded systems &amp; electronics</h3>
+          </div>
+          <div class="tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ff7431" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+            <h3>Software, controls &amp; autonomy</h3>
+          </div>
+          <div class="tile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ff7431" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <h3>Teamwork, leadership &amp; engineering thinking</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo strip -->
+    <section class="section reveal">
+      <div class="container stack" style="gap: 36px">
+        <h2 class="title" style="font-size: clamp(28px, 3vw, 40px)">Inside the workshop</h2>
+        <div class="grid grid--photos">
+          <img class="photo-cover h-300" src="assets/img/workshop.jpg" alt="Members working around a 3D printer and laptops" loading="lazy">
+          <img class="photo-cover h-300" src="assets/img/build-2.jpg" alt="Member wiring a robot chassis at the bench" loading="lazy">
+          <img class="photo-cover h-300" src="assets/img/meeting.jpg" alt="A packed club meeting in a lecture room" loading="lazy">
+          <img class="photo-cover h-300" src="assets/img/pyramid.jpg" alt="Club leaders forming a human pyramid on the lawn" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section--orange section--tight cta">
+      <div class="container">
+        <div class="copy">
+          <h2>No experience? Perfect.</h2>
+          <p>Most of our members learned by building. Drop into a general meeting on [DAY &amp; TIME] at [LOCATION].</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--dark" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join our Discord</a>
+          <a class="btn btn--ghost-dark" href="https://instagram.com/umassrobotics" target="_blank" rel="noopener">Follow on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/logo-dropout.png" alt="UMass Robotics Club">
+          <p>Building the future, one robot at a time. A registered student organization at UMass Amherst.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Footer">
+            <h2>Explore</h2>
+            <a href="about.html">Teams</a>
+            <a href="executive-board.html">Leadership</a>
+            <a href="fundraising.html">Support Us</a>
+            <a href="contact-us.html">Contact</a>
+          </nav>
+          <div class="footer-col">
+            <h2>Connect</h2>
+            <a href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Discord</a>
+            <a href="https://instagram.com/umassrobotics" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://linkedin.com/company/umass-robotics-club" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://campuspulse.org/organization/umass-robotics-club" target="_blank" rel="noopener">Campus Pulse</a>
+          </div>
+          <div class="footer-col">
+            <h2>Email</h2>
+            <a href="mailto:umassroboticsclub@gmail.com">umassroboticsclub@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 UMass Robotics Club · University of Massachusetts Amherst</p>
+        <p>Amherst, MA</p>
       </div>
     </div>
-  </section>
+  </footer>
 
-</main>
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

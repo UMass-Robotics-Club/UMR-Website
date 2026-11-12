@@ -3,41 +3,118 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us | UMass Robotics Club</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- Font Awesome for social icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pIVxgXH5gCdC0kU24j+HvjHie4U0c7lDmUlFKEfERTTQtOMgF+Yfkg7xI1D6df6h9GCeE5R5ZdCL3+bjv+w5xg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Contact | UMass Robotics Club</title>
+  <meta name="description" content="Get in touch with the UMass Robotics Club on Discord, email, Instagram, LinkedIn or Campus Pulse.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="banner">
-    <img src="assets/logo.png" alt="Robotics Club Logo" class="logo">
-
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="fundraising.html">Fundraising</a>
-      <a href="executive-board.html">Executive Board</a>
-      <a href="contact-us.html" class="active">Contact Us</a>
-    </nav>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home"></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav id="site-nav" class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">Teams</a>
+        <a href="executive-board.html">Leadership</a>
+        <a href="fundraising.html">Support Us</a>
+        <a href="contact-us.html" aria-current="page">Contact</a>
+        <a class="nav-cta" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join us</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="section reveal">
-      <h1>Contact Us</h1>
-      <p>Ways to reach the UMass Robotics Club are listed below:</p>
-      <ul class="contact-list">
-        <li><i class="fab fa-discord"></i>Join our <a href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Discord</a></li>
-        <li><i class="fas fa-envelope"></i>Email us at <a href="mailto:umassroboticsclub@gmail.com">umassroboticsclub@gmail.com</a></li>
-        <li><i class="fas fa-university"></i>Visit our <a href="https://campuspulse.org/organization/umass-robotics-club" target="_blank" rel="noopener">Campus Pulse page</a></li>
-        <li><i class="fab fa-instagram"></i>Follow us on <a href="https://instagram.com/umassrobotics" target="_blank" rel="noopener">Instagram</a></li>
-        <li><i class="fas fa-calendar-alt"></i>See events on our <a href="https://calendar.google.com/calendar/embed?src=YOUR_CALENDAR_ID" target="_blank" rel="noopener">Google Calendar</a></li>
-        <li><i class="fab fa-linkedin"></i>Connect on <a href="https://linkedin.com/company/umass-robotics-club" target="_blank" rel="noopener">LinkedIn</a></li>
-      </ul>
+  <main id="main">
+
+    <section class="section">
+      <div class="container split split--top">
+        <div class="stack" style="gap: 24px; flex-basis: 400px">
+          <p class="eyebrow">Contact</p>
+          <h1 class="display" style="font-size: clamp(42px, 5.2vw, 72px)">Come build with us.</h1>
+          <p class="lead">Questions, sponsorships, or just curious? Discord is the fastest way to reach us, or pick any channel below.</p>
+          <div class="meeting-box cut-tr">
+            <p class="eyebrow eyebrow--light" style="font-size: 13px">General meetings</p>
+            <strong>[DAY &amp; TIME]</strong>
+            <span>[BUILDING &amp; ROOM], UMass Amherst</span>
+          </div>
+        </div>
+
+        <div class="channels" style="flex: 1.4 1 560px">
+          <a class="channel channel--primary" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+            <div><strong>Discord</strong><span>Join the server for announcements, builds, help</span></div>
+          </a>
+          <a class="channel" href="mailto:umassroboticsclub@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <div><strong>Email</strong><span>umassroboticsclub@gmail.com</span></div>
+          </a>
+          <a class="channel" href="https://instagram.com/umassrobotics" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg>
+            <div><strong>Instagram</strong><span>@umassrobotics</span></div>
+          </a>
+          <a class="channel" href="https://linkedin.com/company/umass-robotics-club" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            <div><strong>LinkedIn</strong><span>UMass Robotics Club</span></div>
+          </a>
+          <a class="channel" href="https://campuspulse.org/organization/umass-robotics-club" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2l8 5H4z"/></svg>
+            <div><strong>Campus Pulse</strong><span>Official RSO page</span></div>
+          </a>
+          <!-- TODO: replace href with the real Google Calendar link -->
+          <a class="channel" href="https://calendar.google.com/calendar/embed?src=YOUR_CALENDAR_ID" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <div><strong>Events calendar</strong><span>See upcoming meetings &amp; events</span></div>
+          </a>
+        </div>
+      </div>
     </section>
+
+    <section class="section--dark">
+      <div class="hazard" aria-hidden="true"></div>
+      <img class="photo-cover h-520" src="assets/img/pyramid.jpg" alt="Club leaders forming a human pyramid on the lawn" loading="lazy">
+    </section>
+
   </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/brand/logo-dropout.png" alt="UMass Robotics Club">
+          <p>Building the future, one robot at a time. A registered student organization at UMass Amherst.</p>
+        </div>
+        <div class="footer-cols">
+          <nav class="footer-col" aria-label="Footer">
+            <h2>Explore</h2>
+            <a href="about.html">Teams</a>
+            <a href="executive-board.html">Leadership</a>
+            <a href="fundraising.html">Support Us</a>
+            <a href="contact-us.html">Contact</a>
+          </nav>
+          <div class="footer-col">
+            <h2>Connect</h2>
+            <a href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Discord</a>
+            <a href="https://instagram.com/umassrobotics" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://linkedin.com/company/umass-robotics-club" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://campuspulse.org/organization/umass-robotics-club" target="_blank" rel="noopener">Campus Pulse</a>
+          </div>
+          <div class="footer-col">
+            <h2>Email</h2>
+            <a href="mailto:umassroboticsclub@gmail.com">umassroboticsclub@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 UMass Robotics Club · University of Massachusetts Amherst</p>
+        <p>Amherst, MA</p>
+      </div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
