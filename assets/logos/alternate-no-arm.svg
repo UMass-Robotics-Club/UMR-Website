@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286.42 59.87">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #333;
+        font-family: AgencyFB-Bold, 'Agency FB';
+        font-size: 27px;
+        font-weight: 700;
+        letter-spacing: .05em;
+        opacity: .97;
+      }
+
+      .cls-2 {
+        fill: #ff7431;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <polygon class="cls-2" points="19.78 37.93 14.59 37.93 12.01 35.34 12.01 14.28 0 14.28 0 42.47 12.04 54.51 38.95 54.51 38.95 14.28 19.78 14.28 19.78 37.93"/>
+      <polygon class="cls-2" points="66.37 14.28 66.37 14.28 62.13 17.94 57.89 14.28 57.89 14.28 42.65 14.28 42.65 54.51 52.4 54.51 52.4 35.9 55.42 33.96 58.43 35.9 58.43 54.51 65.62 54.51 65.62 35.89 68.86 33.96 71.66 35.89 71.66 54.51 81.61 54.51 81.61 14.28 66.37 14.28"/>
+      <polygon class="cls-2" points="85.31 54.51 85.31 14.28 112.52 14.28 124.26 26.02 124.26 30.04 124.26 30.04 121.78 32.64 121.78 32.64 121.03 33.42 124.26 36.79 124.26 36.79 124.26 54.51 112.17 54.51 112.17 54.51 112.19 54.51 112.19 39.17 109.08 36.07 104.79 36.07 104.79 54.51 85.31 54.51"/>
+      <text class="cls-1" transform="translate(131.43 32.34)"><tspan x="0" y="0">UMass</tspan><tspan x="0" y="22.12">Robotics Club</tspan></text>
+    </g>
+  </g>
+</svg>
