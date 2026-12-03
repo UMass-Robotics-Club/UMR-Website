@@ -10,6 +10,23 @@ if (toggle && nav) {
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   });
+
+  const closeNav = () => {
+    nav.classList.remove('is-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open menu');
+  };
+
+  // Close the mobile menu with Escape or after following an in-page link
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+  nav.addEventListener('click', (e) => {
+    if (e.target.closest('a')) closeNav();
+  });
 }
 
 // Reveal sections as they scroll into view
