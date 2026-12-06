@@ -14,6 +14,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&amp;family=EB+Garamond:ital,wght@0,400;1,400&amp;display=swap">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -22,17 +25,16 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home"></a>
+      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home" width="1326" height="426"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
       <nav id="site-nav" class="nav" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="about.html">Teams</a>
+        <a href="about.html">Research</a>
         <a href="executive-board.html">Leadership</a>
-        <a href="fundraising.html" aria-current="page">Support Us</a>
         <a href="contact-us.html">Contact</a>
-        <a class="nav-cta" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join us</a>
+        <a class="nav-cta" href="fundraising.html" aria-current="page">Support Us</a>
       </nav>
     </div>
   </header>
@@ -43,7 +45,6 @@
     <section class="section--dark">
       <div class="container hero split">
         <div class="stack" style="gap: 24px; flex-basis: 540px">
-          <p class="eyebrow">Support us · Fundraising</p>
           <h1 class="display" style="font-size: clamp(40px, 5vw, 72px)">Invest in the next generation of <span class="accent">roboticists.</span></h1>
           <p class="lead">Sponsors fund the materials, events, and education programs that make robotics accessible to every UMass student, whatever their major.</p>
           <div class="btn-row">
@@ -51,7 +52,6 @@
             <a class="btn btn--ghost-light" href="#levels">Sponsor levels</a>
           </div>
         </div>
-        <img class="photo-cover h-520 cut-2" style="flex-basis: 420px" src="assets/img/workshop.jpg" alt="Members building around a 3D printer in the workshop">
       </div>
       <div class="hazard" aria-hidden="true"></div>
     </section>
@@ -60,7 +60,6 @@
     <section class="section reveal">
       <div class="container stack stack--lg">
         <div class="stack stack--sm">
-          <p class="eyebrow">Ways to partner</p>
           <h2 class="title">Two ways to get involved</h2>
         </div>
         <div class="grid grid--wide" style="gap: 24px">
@@ -83,13 +82,11 @@
       <div class="container stack stack--lg">
         <div class="head-row">
           <div class="stack stack--sm">
-            <p class="eyebrow">Sponsor recognition levels</p>
             <h2 class="title">Choose your <span class="accent">level</span></h2>
           </div>
-          <p class="prose" style="max-width: 460px">Every level builds on the one below it. All packages can be customized to meet your organization’s goals.</p>
         </div>
-        <div class="tiers">
-          <div class="tier tier--bronze cut-tr">
+        <div class="tiers cut-tr">
+          <div class="tier cut-tr">
             <p class="tier-name">Bronze</p>
             <p class="tier-price">$250<span>+</span></p>
             <ul class="tier-list">
@@ -97,22 +94,22 @@
               <li>Company mentioned at large events</li>
             </ul>
           </div>
-          <div class="tier tier--silver cut-tr">
+          <div class="tier cut-tr">
             <p class="tier-name">Silver</p>
             <p class="tier-price">$500<span>+</span></p>
-            <p class="tier-includes">Everything in Bronze, plus:</p>
             <ul class="tier-list">
               <li>Company spotlight on our social media</li>
               <li>Company logo featured on club signage</li>
+            <p class="tier-includes">And Everything in Bronze</p>
             </ul>
           </div>
-          <div class="tier tier--gold cut-tr">
+          <div class="tier cut-tr">
             <p class="tier-name">Gold</p>
             <p class="tier-price">$1,000<span>+</span></p>
-            <p class="tier-includes">Everything in Silver, plus:</p>
             <ul class="tier-list">
               <li>Your logo on our robot</li>
               <li>Direct recruiting access to our members</li>
+            <p class="tier-includes">And Everything in Silver</p>
             </ul>
           </div>
         </div>
@@ -121,24 +118,20 @@
     </section>
 
     <!-- Letter -->
-    <section class="section section--light reveal">
-      <div class="container split split--top">
-        <div class="stack" style="gap: 16px; flex-basis: 300px">
-          <p class="eyebrow">A message from our leadership</p>
-          <h2 class="title" style="font-size: clamp(30px, 3.2vw, 42px)">Dear future supporter,</h2>
-          <img class="letter-mark" src="assets/brand/logo-dropout-vertical.png" alt="">
+    <section class="section section--light section--letter reveal">
+      <div class="container">
+      <div class="letter">
+        <h2 class="title" style="font-size: clamp(30px, 3.2vw, 35px); font-family: 'open sans';">Dear future supporter,</h2>
+        <p>Our mission is to create a welcoming space for all students, no matter their major or experience level, to explore the world of robotics.</p>
+        <p>Our club brings together students from engineering, computer science, and beyond to explore robotics through hands-on projects. We’re a community of makers and innovators who believe the best learning happens when you turn ideas into real, functional machines.</p>
+        <p>Your sponsorship invests in the next generation of roboticists and engineers. It creates opportunities for students to experiment, fail, learn, and ultimately succeed in ways that will shape their careers and our industry.</p>
+        <p>We hope you’ll join us in building a future where innovation, education, and collaboration drive everything we do.</p>
+        <p class="signoff">Thank you,</p>
+        <div class="signers">
+          <p><strong>Yonatan Tevet-Markelevich</strong><span>President, UMass Robotics Club</span></p>
+          <p><strong>Imad Khan</strong><span>Vice-President, UMass Robotics Club</span></p>
         </div>
-        <div class="letter" style="flex: 2 1 560px">
-          <p>Our mission is to create a welcoming space for all students, no matter their major or experience level, to explore the world of robotics.</p>
-          <p>Our club brings together students from engineering, computer science, and beyond to explore robotics through hands-on projects. We’re a community of makers and innovators who believe the best learning happens when you turn ideas into real, functional machines.</p>
-          <p>Your sponsorship invests in the next generation of roboticists and engineers. It creates opportunities for students to experiment, fail, learn, and ultimately succeed in ways that will shape their careers and our industry.</p>
-          <p>We hope you’ll join us in building a future where innovation, education, and collaboration drive everything we do.</p>
-          <p class="signoff">Thank you,</p>
-          <div class="signers">
-            <p><strong>Yonatan Tevet-Markelevich</strong><span>President, UMass Robotics Club</span></p>
-            <p><strong>Imad Khan</strong><span>Vice-President, UMass Robotics Club</span></p>
-          </div>
-        </div>
+      </div>
       </div>
     </section>
 
@@ -146,7 +139,6 @@
     <section id="donate" class="section reveal">
       <div class="container stack stack--lg">
         <div class="stack stack--sm" style="max-width: 720px">
-          <p class="eyebrow">How to donate</p>
           <h2 class="title">Give through UMass Amherst</h2>
           <p class="prose">All gifts go through the university. Be sure to designate <strong>“UMass Robotics Club”</strong> so your gift reaches us.</p>
         </div>

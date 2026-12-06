@@ -14,6 +14,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -22,17 +25,16 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home"></a>
+      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home" width="1326" height="426"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
       <nav id="site-nav" class="nav" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="about.html">Teams</a>
+        <a href="about.html">Research</a>
         <a href="executive-board.html" aria-current="page">Leadership</a>
-        <a href="fundraising.html">Support Us</a>
         <a href="contact-us.html">Contact</a>
-        <a class="nav-cta" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join us</a>
+        <a class="nav-cta" href="fundraising.html">Support Us</a>
       </nav>
     </div>
   </header>
@@ -44,12 +46,11 @@
       <div class="container stack" style="gap: 40px; padding-top: 88px; padding-bottom: 88px">
         <div class="split split--end" style="gap: 24px 64px">
           <div class="stack" style="gap: 20px; flex-basis: 520px">
-            <p class="eyebrow">Leadership · 2026–27</p>
             <h1 class="display" style="font-size: clamp(42px, 5.4vw, 76px)">The people behind <span class="accent">the robots.</span></h1>
           </div>
           <p class="prose" style="flex-basis: 380px">Our executive board and team leads keep the workshop running: organizing builds, mentoring new members, and connecting the club with labs and sponsors.</p>
         </div>
-        <img class="photo-cover h-600 cut-lg" style="object-position: 50% 40%" src="assets/img/eboard.jpg" alt="The UMR executive board standing together on the lawn, Fall 2026">
+        <img class="photo-cover h-600 cut-lg" style="object-position: 50% 40%" src="assets/img/eboard.webp" srcset="assets/img/eboard-800.webp 800w, assets/img/eboard.webp 1600w" sizes="(max-width: 1280px) 100vw, 1232px" width="1600" height="1067" fetchpriority="high" alt="The UMR executive board standing together on the lawn, Fall 2026">
       </div>
     </section>
 
@@ -57,35 +58,20 @@
     <section class="section reveal">
       <div class="container stack stack--lg">
         <div class="stack stack--sm">
-          <p class="eyebrow">Executive board &amp; team leads</p>
-          <h2 class="title">Meet the board</h2>
+          <h2 class="title">Meet the Executive Board &amp; Team Leads</h2>
         </div>
-        <!-- TODO: replace remaining [Role] placeholders with each person's position -->
         <ul class="people">
-          <li class="person"><img class="cut-tr" src="assets/team/yonatan.jpg" alt="Portrait of Yonatan" loading="lazy"><div class="meta"><p class="name">Yonatan Tevet-Markelevich</p><p class="role">President</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/imad.jpg" alt="Portrait of Imad" loading="lazy"><div class="meta"><p class="name">Imad Khan</p><p class="role">Vice-President</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/fardeen.jpg" alt="Portrait of Fardeen" loading="lazy"><div class="meta"><p class="name">Fardeen</p><p class="role">[Role]</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/felicite.jpg" alt="Portrait of Felicite" loading="lazy"><div class="meta"><p class="name">Felicite</p><p class="role">[Role]</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/isa.jpg" alt="Portrait of Isa" loading="lazy"><div class="meta"><p class="name">Isa</p><p class="role">[Role]</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/jonathan.jpg" alt="Portrait of Jonathan" loading="lazy"><div class="meta"><p class="name">Jonathan</p><p class="role">[Role]</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/keshav.jpg" alt="Portrait of Keshav" loading="lazy"><div class="meta"><p class="name">Keshav</p><p class="role">[Role]</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/spencer.jpg" alt="Portrait of Spencer" loading="lazy"><div class="meta"><p class="name">Spencer</p><p class="role">[Role]</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/tisya.jpg" alt="Portrait of Tisya" loading="lazy"><div class="meta"><p class="name">Tisya</p><p class="role">[Role]</p></div></li>
-          <li class="person"><img class="cut-tr" src="assets/team/tyler.jpg" alt="Portrait of Tyler" loading="lazy"><div class="meta"><p class="name">Tyler</p><p class="role">[Role]</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/yonatan.webp" width="576" height="720" alt="Portrait of Yonatan" loading="lazy"><div class="meta"><p class="name">Yonatan Tevet-Markelevich</p><p class="role">President</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/imad.webp" width="576" height="720" alt="Portrait of Imad" loading="lazy"><div class="meta"><p class="name">Imad Khan</p><p class="role">Vice-President</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/felicite.webp" width="576" height="720" alt="Portrait of Felicite" loading="lazy"><div class="meta"><p class="name">Felicite Neveu</p><p class="role">Fundraising Chair &amp; Electrical Lead</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/tisya.webp" width="576" height="720" alt="Portrait of Tisya" loading="lazy"><div class="meta"><p class="name">Tisya Singh</p><p class="role">Outreach Chair</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/keshav.webp" width="576" height="720" alt="Portrait of Keshav" loading="lazy"><div class="meta"><p class="name">Keshav Garg</p><p class="role">Outreach Chair</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/fardeen.webp" width="576" height="720" alt="Portrait of Fardeen" loading="lazy"><div class="meta"><p class="name">Fardeen Riaz Ahamed</p><p class="role">Secretary</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/spencer.webp" width="576" height="720" alt="Portrait of Spencer" loading="lazy"><div class="meta"><p class="name">Spencer Little</p><p class="role">Project Manager</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/isa.webp" width="576" height="720" alt="Portrait of Isa" loading="lazy"><div class="meta"><p class="name">Isa Castro-McCauley</p><p class="role">Mechanical Lead</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/jonathan.webp" width="576" height="720" alt="Portrait of Jonathan" loading="lazy"><div class="meta"><p class="name">Jonathan Olvera</p><p class="role">Electrical Lead</p></div></li>
+          <li class="person"><img class="cut-tr" src="assets/team/tyler.webp" width="576" height="720" alt="Portrait of Tyler" loading="lazy"><div class="meta"><p class="name">Tyler Nelson</p><p class="role">Software Lead</p></div></li>
         </ul>
-      </div>
-    </section>
-
-    <!-- Want to lead -->
-    <section class="section section--light reveal">
-      <div class="container split">
-        <img class="photo-cover h-440" style="flex-basis: 560px" src="assets/img/team-laying.jpg" alt="Club leaders lying across the stairs in a campus building" loading="lazy">
-        <div class="stack" style="gap: 18px; flex-basis: 360px">
-          <h2 class="title" style="font-size: clamp(30px, 3.2vw, 42px)">Want to lead?</h2>
-          <p class="prose">Every board member started as a general member. Board elections are held [WHEN], so keep an eye on Discord for nominations.</p>
-          <a class="btn btn--dark" style="align-self: flex-start" href="contact-us.html">Get in touch
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        </div>
       </div>
     </section>
 

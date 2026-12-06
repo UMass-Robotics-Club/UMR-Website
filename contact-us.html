@@ -14,6 +14,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="apple-touch-icon" href="assets/favicon.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -22,17 +25,16 @@
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home"></a>
+      <a class="brand" href="index.html"><img src="assets/brand/logo-horizontal.png" alt="UMass Robotics Club home" width="1326" height="426"></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
       </button>
       <nav id="site-nav" class="nav" aria-label="Main">
         <a href="index.html">Home</a>
-        <a href="about.html">Teams</a>
+        <a href="about.html">Research</a>
         <a href="executive-board.html">Leadership</a>
-        <a href="fundraising.html">Support Us</a>
         <a href="contact-us.html" aria-current="page">Contact</a>
-        <a class="nav-cta" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">Join us</a>
+        <a class="nav-cta" href="fundraising.html">Support Us</a>
       </nav>
     </div>
   </header>
@@ -40,20 +42,14 @@
   <main id="main">
 
     <section class="section">
-      <div class="container split split--top">
+      <div class="container split">
         <div class="stack" style="gap: 24px; flex-basis: 400px">
-          <p class="eyebrow">Contact</p>
           <h1 class="display" style="font-size: clamp(42px, 5.2vw, 72px)">Come build with us.</h1>
           <p class="lead">Questions, sponsorships, or just curious? Discord is the fastest way to reach us, or pick any channel below.</p>
-          <div class="meeting-box cut-tr">
-            <p class="eyebrow eyebrow--light" style="font-size: 13px">General meetings</p>
-            <strong>[DAY &amp; TIME]</strong>
-            <span>[BUILDING &amp; ROOM], UMass Amherst</span>
-          </div>
         </div>
 
         <div class="channels" style="flex: 1.4 1 560px">
-          <a class="channel channel--primary" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">
+          <a class="channel" href="https://discord.gg/dqSUyxUDCH" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
             <div><strong>Discord</strong><span>Join the server for announcements, builds, help</span></div>
           </a>
@@ -83,8 +79,7 @@
     </section>
 
     <section class="section--dark">
-      <div class="hazard" aria-hidden="true"></div>
-      <img class="photo-cover h-520" src="assets/img/pyramid.jpg" alt="Club leaders forming a human pyramid on the lawn" loading="lazy">
+      <img class="image-cover" src="assets/img/pyramid.webp" srcset="assets/img/pyramid-800.webp 800w, assets/img/pyramid.webp 1600w" sizes="100vw" width="1600" height="1067" alt="Club leaders forming a human pyramid on the lawn" loading="lazy">
     </section>
 
   </main>

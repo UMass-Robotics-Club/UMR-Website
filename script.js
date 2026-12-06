@@ -32,6 +32,17 @@ if (toggle && nav) {
 // Reveal sections as they scroll into view
 const reveals = document.querySelectorAll('.reveal');
 
+// Sections already on screen when the page opens appear at once, without
+// fading, so nothing visible on load waits on the animation
+reveals.forEach((el) => {
+  if (el.getBoundingClientRect().top < window.innerHeight) {
+    el.style.transition = 'none';
+    el.classList.add('is-visible');
+    void el.offsetHeight; // apply the visible state before restoring transitions
+    el.style.transition = '';
+  }
+});
+
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
